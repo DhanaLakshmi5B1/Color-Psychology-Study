@@ -49,6 +49,14 @@ Color psychology is an important aspect of UI/UX design. Proper color selection 
 
 ## Proof of Execution
 
-![Report Screenshot](proof1.png)
+### Proof 1 – Color Psychology Chart
 
-![GitHub Screenshot](proof2.png)
+![Color Psychology Chart](color-chart.png)
+
+### Proof 2 – Color Psychology Study Report
+
+![Color Psychology Study Report](proof1.png)
+
+### Proof 3 – GitHub Repository Upload
+
+![GitHub Repository Upload](proof2.png)
