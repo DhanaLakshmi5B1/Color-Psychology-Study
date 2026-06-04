@@ -8,11 +8,11 @@ Intern Name: KANDEPU DHANA LAKSHMI
 
 Intern ID: CITS2813
 
-Domain: UI/UX Intern
+Domain: UI/UX Design
 
 Duration: 8 Weeks
 
-Mentor: Neela Santosh Kumar
+Mentor Name: Neela Santosh Kumar
 
 ## Objective
 
